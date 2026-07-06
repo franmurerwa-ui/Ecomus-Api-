@@ -9,7 +9,6 @@ import styles from './WishlistPage.module.css';
 const WishlistPage = () => {
   const items    = useWishlistStore((s) => s.items);
   const navigate = useNavigate();
-
   return (
     <div className={`container ${styles.page}`}>
       <div className={styles.header}>
