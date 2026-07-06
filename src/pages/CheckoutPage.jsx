@@ -10,11 +10,10 @@ import styles from './CheckoutPage.module.css';
 
 const CheckoutPage = () => {
   const [loading, setLoading] = useState(false);
-  
+
   const { items, fetchCart }  = useCartStore();
   const toast                 = useToastStore();
   const navigate              = useNavigate();
-
   const total = items.reduce((s, i) => {
     const price = i.variant?.price ?? i.product?.price ?? i.price ?? 0;
     return s + price * (i.quantity || 1);
