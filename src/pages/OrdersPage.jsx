@@ -8,12 +8,10 @@ import EmptyState from '../components/ui/EmptyState';
 import Button from '../components/ui/Button';
 import { formatCurrency, formatDate } from '../utils/formatters';
 import styles from './OrdersPage.module.css';
-
 const statusVariant = {
   PENDING: 'warning', PAID: 'primary', SHIPPED: 'accent',
   DELIVERED: 'success', CANCELLED: 'error',
 };
-
 const OrdersPage = () => {
   const [orders, setOrders]   = useState([]);
   const [loading, setLoading] = useState(true);

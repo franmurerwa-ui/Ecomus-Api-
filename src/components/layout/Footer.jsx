@@ -39,10 +39,11 @@ const Footer = () => (
 
       {/* Bottom Section */}
       <div className="border-t border-gray-700 pt-6 md:pt-8">
-        <p className="text-gray-400 text-xs md:text-sm">© {new Date().getFullYear()} Ecomus. Built for the Frontend Developer Assignment.</p>
+        <p className="text-gray-400 text-xs md:text-sm">© {new Date().getFullYear()} Ecomus</p>
       </div>
     </div>
   </footer>
+
 );
 
 export default Footer;

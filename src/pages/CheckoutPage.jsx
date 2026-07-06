@@ -10,6 +10,7 @@ import styles from './CheckoutPage.module.css';
 
 const CheckoutPage = () => {
   const [loading, setLoading] = useState(false);
+  
   const { items, fetchCart }  = useCartStore();
   const toast                 = useToastStore();
   const navigate              = useNavigate();
